@@ -1,0 +1,16 @@
+# Datasets
+dataset/
+MICCAI_BraTS2020_TrainingData/
+
+# Model files
+*.pth
+
+# Numpy data
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code temp
+tempCodeRunnerFile.py
